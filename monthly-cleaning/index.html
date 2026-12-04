@@ -969,9 +969,10 @@ function nxAddName(){let n=prompt('Your first name (as you want it to show):');i
 function BR_CHOICES(){return [["",["Monthly","Quarterly bonus"]]];}
 
 // ── BLACK ROSE MONTHLY: say clearly when there's no sheet to save to yet ──
-setTimeout(function(){if(typeof scriptUrl!=='undefined'&&scriptUrl)return;const app=document.getElementById('app');if(!app||document.getElementById('br-mj-note'))return;
+const mjT=setInterval(function(){const app=document.getElementById('app');if(!app||getComputedStyle(app).display==='none')return;clearInterval(mjT);   /* decide once the page is open (after the PIN) */
+  if(typeof scriptUrl!=='undefined'&&scriptUrl)return;if(document.getElementById('br-mj-note'))return;
   const d=document.createElement('div');d.id='br-mj-note';d.className='nx-trial';d.style.cssText='background:#f2b55226;border:1px solid #f2b55288;color:#f2b552;padding:10px 16px;font:600 14px Outfit,sans-serif;text-align:center';
-  d.textContent='Monthly jobs aren’t saving to a sheet yet: ticks stay on this device until the monthly sheet is set up.';app.insertBefore(d,app.firstChild);},2500);
+  d.textContent='Monthly jobs aren’t saving to a sheet yet: ticks stay on this device until the monthly sheet is set up.';app.insertBefore(d,app.firstChild);},1500);
 // ── NEW PAGE: pick your name, tap the jobs you've done ──
 const NX_AREAS=[["Quarterly bonus",/^Quarterly: /],["Monthly",/./]];
 const NX_LIST=MONTHS, NX_KEYS=MONTH_KEYS, NX_KIND='month';
@@ -1338,9 +1339,10 @@ function parseJobsCSV(csv){const lines=csv.split('\n').slice(1).filter(l=>l.trim
 
 // ── SHEET WRITE ──
 function queueSheetSync(){if(syncTimer)clearTimeout(syncTimer);syncTimer=setTimeout(pushToSheet,1500);}
-setTimeout(function(){if(typeof scriptUrl!=='undefined'&&scriptUrl)return;const app=document.getElementById('app');if(!app||document.getElementById('br-mj-note'))return;
+const mjT=setInterval(function(){const app=document.getElementById('app');if(!app||getComputedStyle(app).display==='none')return;clearInterval(mjT);   /* decide once the page is open (after the PIN) */
+  if(typeof scriptUrl!=='undefined'&&scriptUrl)return;if(document.getElementById('br-mj-note'))return;
   const d=document.createElement('div');d.id='br-mj-note';d.className='nx-trial';d.style.cssText='background:#f2b55226;border:1px solid #f2b55288;color:#f2b552;padding:10px 16px;font:600 14px system-ui,sans-serif;text-align:center';
-  d.textContent='Monthly jobs aren’t saving to a sheet yet: ticks stay on this iPad until the monthly sheet is set up. Tell a manager.';app.insertBefore(d,app.firstChild);},2500);
+  d.textContent='Monthly jobs aren’t saving to a sheet yet: ticks stay on this iPad until the monthly sheet is set up. Tell a manager.';app.insertBefore(d,app.firstChild);},1500);
 
 /* ── ROLL-OUT WAVES + WHO'S USING THIS IPAD (added 26 Nov 2026) ──
    Changes switch on in waves so staff get a few at a time: wave 2 from Mon 30 Nov, wave 3 from Mon 7 Dec (6am).
