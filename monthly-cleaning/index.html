@@ -969,7 +969,7 @@ function nxAddName(){let n=prompt('Your first name (as you want it to show):');i
 function BR_CHOICES(){return [["",["Monthly","Quarterly bonus"]]];}
 
 // ── BLACK ROSE MONTHLY: say clearly when there's no sheet to save to yet ──
-const mjT=setInterval(function(){const app=document.getElementById('app');if(!app||getComputedStyle(app).display==='none')return;clearInterval(mjT);   /* decide once the page is open (after the PIN) */
+const brMjT=setInterval(function(){const app=document.getElementById('app');if(!app||getComputedStyle(app).display==='none')return;clearInterval(brMjT);   /* decide once the page is open (after the PIN) */
   if(typeof scriptUrl!=='undefined'&&scriptUrl)return;if(document.getElementById('br-mj-note'))return;
   const d=document.createElement('div');d.id='br-mj-note';d.className='nx-trial';d.style.cssText='background:#f2b55226;border:1px solid #f2b55288;color:#f2b552;padding:10px 16px;font:600 14px Outfit,sans-serif;text-align:center';
   d.textContent='Monthly jobs aren’t saving to a sheet yet: ticks stay on this device until the monthly sheet is set up.';app.insertBefore(d,app.firstChild);},1500);
