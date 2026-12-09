@@ -2034,14 +2034,33 @@ async function msRemote(){
 function msTyping(){const a=document.activeElement;return a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName);}
 function msRender(){if(!msTyping()&&typeof switchTab==='function')switchTab(currentTab);}
 function msRetry(){if(!msRetryT)msRetryT=setTimeout(()=>{msRetryT=0;if(msDirty())queueSheetSync();},30000);}
+/* ── SAVE DETAILS (9 Dec 2026) ──
+   Each save also tells the sheet's script WHICH jobs this iPad changed, and what the job looked like on the sheet
+   before this iPad changed it. A script that knows about this (Black Rose closing jobs first) then only touches those
+   jobs, keeps a newer tick another iPad saved in the meantime, and writes every change to a Log tab.
+   Scripts that don't know about it ignore the extra fields and save as before. */
+let msExtra=null;
+function msDevice(){try{let d=localStorage.getItem('bl_device');if(!d){d=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():String(Math.random()).slice(2)+Date.now();localStorage.setItem('bl_device',d);}return d;}catch(e){return '';}}
+function msBase4(s){if(!s)return null;try{const o=JSON.parse(s);return{assignedTo:o.assignedTo||'',done:!!o.done,notes:o.notes||'',timestamp:o.timestamp||''};}catch(e){return null;}}
+function msOrig(){try{return JSON.parse(localStorage.getItem(MS_KEY+'_orig')||'{}')||{};}catch(e){return {};}}
+function msOrigSave(o){try{localStorage.setItem(MS_KEY+'_orig',JSON.stringify(o));}catch(e){}}
+function msOrigAdd(ids,base){const o=msOrig();ids.forEach(id=>{if(!(id in o))o[id]=base&&base.jobs?(base.jobs[id]||''):'';});msOrigSave(o);}
+function msOrigDone(ids){const o=msOrig();ids.forEach(id=>{delete o[id];});msOrigSave(o);}
+function msDetails(d){if(!d)return null;const o=msOrig(),ch={};
+  d.jobs.forEach(j=>{ch[j.id]=msBase4(j.id in o?o[j.id]:(msBase&&msBase.jobs?msBase.jobs[j.id]:''));});
+  let who='';try{who=typeof nxMe==='function'?nxMe():'';}catch(e){}
+  return{sync:2,changed:ch,gone:d.gone,device:msDevice(),who:who,page:MS_KEY.replace(/^ms_base_/,'')};}
+(function(){const f0=window.fetch;window.fetch=function(u,opt){try{if(msExtra&&opt&&opt.method==='POST'&&typeof opt.body==='string'&&scriptUrl&&String(u)===String(scriptUrl)){const b=JSON.parse(opt.body);Object.assign(b,msExtra);opt=Object.assign({},opt,{body:JSON.stringify(b)});}}catch(e){}return f0.call(window,u,opt);};})();
 const msLoad0=loadFromSheet,msPush0=pushToSheet,msQueue0=queueSheetSync;
 queueSheetSync=function(){msDirty(1);return msQueue0.apply(this,arguments);};
 let msGot=false;const msParse0=parseJobsCSV;
 loadFromSheet=async function(){
   const pend=msDirty()?msDiff(msBase,state):null;   // changes made on this iPad that never reached the sheet
+  const oldBase=msBase;
   msGot=false;const pj=parseJobsCSV;parseJobsCSV=function(c){msParse0(c);msGot=true;};
   try{await msLoad0();}finally{parseJobsCSV=pj;}
   if(!msGot)return;                           // couldn't reach the sheet: keep what this iPad has
+  if(pend)msOrigAdd(pend.jobs.map(j=>j.id),oldBase);   // remember what those unsent changes were based on
   msBase=msSnap(state);msKeep();
   if(pend){const m=msApply(pend,state);state.jobs=m.jobs;state.staff=m.staff;saveState();msRender();queueSheetSync();}};
 pushToSheet=async function(){
@@ -2053,12 +2072,14 @@ pushToSheet=async function(){
   try{
     let remote=null;try{remote=await msRemote();}catch(e){}
     if(!remote){showSync('No connection: your ticks are kept on this iPad and will save when it’s back','err');msRetry();return;}
-    const m=msApply(msDiff(msBase,state),remote);
+    const d=msDiff(msBase,state),m=msApply(d,remote);
     state.jobs=m.jobs;state.staff=m.staff;saveState();
     const sent=msSnap(m);let failed=false;const ss=showSync;
     showSync=function(msg,st){if(st==='err')failed=true;return ss.apply(this,arguments);};
-    try{await msPush0();}finally{showSync=ss;}
+    msExtra=msDetails(d);
+    try{await msPush0();}finally{showSync=ss;msExtra=null;}
     if(failed){msRetry();return;}
+    msOrigDone(d?d.jobs.map(j=>j.id):[]);
     msBase=sent;msKeep();if(!msDiff(msBase,state))msDirty(0);msRender();
   }finally{msBusy=false;}};
 async function msRefresh(){
