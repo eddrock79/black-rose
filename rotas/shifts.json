@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T08:00:36",
+  "generated": "2026-12-19T20:00:25",
   "days": {
     "2026-12-14": [
       {
@@ -262,14 +262,14 @@
         "end": "5:00 PM"
       },
       {
-        "name": "Keefe",
-        "start": "10:00 AM",
-        "end": "5:00 PM"
-      },
-      {
         "name": "Chloe",
         "start": "5:00 PM",
         "end": "1:30 AM"
+      },
+      {
+        "name": "Mali",
+        "start": "2:00 PM",
+        "end": "8:00 PM"
       },
       {
         "name": "Jane",
