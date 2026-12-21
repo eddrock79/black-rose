@@ -1,260 +1,6 @@
 {
-  "generated": "2026-12-19T20:00:25",
+  "generated": "2026-12-21T08:00:31",
   "days": {
-    "2026-12-14": [
-      {
-        "name": "Dave",
-        "start": "9:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Callan",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Mali",
-        "start": "11:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Jane",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Frank",
-        "start": "10:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Scott M.",
-        "start": "5:00 PM",
-        "end": "10:00 PM"
-      }
-    ],
-    "2026-12-15": [
-      {
-        "name": "Dave",
-        "start": "9:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Callan",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Mali",
-        "start": "11:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Jane",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Stuart",
-        "start": "5:00 PM",
-        "end": "10:00 PM"
-      },
-      {
-        "name": "Frank",
-        "start": "10:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Scott M.",
-        "start": "5:00 PM",
-        "end": "10:00 PM"
-      }
-    ],
-    "2026-12-16": [
-      {
-        "name": "Dave",
-        "start": "6:45 AM",
-        "end": "11:00 AM"
-      },
-      {
-        "name": "Keefe",
-        "start": "10:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Chaz",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Aaron",
-        "start": "11:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Jane",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Junior",
-        "start": "11:00 AM",
-        "end": "4:30 PM"
-      },
-      {
-        "name": "Frank",
-        "start": "10:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Scott M.",
-        "start": "5:00 PM",
-        "end": "10:00 PM"
-      }
-    ],
-    "2026-12-17": [
-      {
-        "name": "Keefe",
-        "start": "8:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Chaz",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Aaron",
-        "start": "11:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Jane",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Frank",
-        "start": "10:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Scott M.",
-        "start": "5:00 PM",
-        "end": "10:00 PM"
-      }
-    ],
-    "2026-12-18": [
-      {
-        "name": "Dave",
-        "start": "8:00 AM",
-        "end": "11:00 AM"
-      },
-      {
-        "name": "Keefe",
-        "start": "11:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Callan",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Chloe",
-        "start": "2:00 PM",
-        "end": "10:00 PM"
-      },
-      {
-        "name": "Stuart",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Junior",
-        "start": "11:00 AM",
-        "end": "4:30 PM"
-      },
-      {
-        "name": "Laura",
-        "start": "5:00 PM",
-        "end": "10:00 PM"
-      },
-      {
-        "name": "Frank",
-        "start": "10:00 AM",
-        "end": "5:00 PM"
-      }
-    ],
-    "2026-12-19": [
-      {
-        "name": "Keefe",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Callan",
-        "start": "2:00 PM",
-        "end": "10:00 PM"
-      },
-      {
-        "name": "Chloe",
-        "start": "9:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Mali",
-        "start": "11:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Stuart",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Alannah",
-        "start": "11:00 AM",
-        "end": "6:00 PM"
-      },
-      {
-        "name": "Laura",
-        "start": "10:00 AM",
-        "end": "10:00 PM"
-      }
-    ],
-    "2026-12-20": [
-      {
-        "name": "Chloe",
-        "start": "10:00 AM",
-        "end": "5:00 PM"
-      },
-      {
-        "name": "Chaz",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Mali",
-        "start": "2:00 PM",
-        "end": "8:00 PM"
-      },
-      {
-        "name": "Aaron",
-        "start": "11:00 AM",
-        "end": "8:00 PM"
-      },
-      {
-        "name": "Stuart",
-        "start": "5:00 PM",
-        "end": "1:30 AM"
-      },
-      {
-        "name": "Scott M.",
-        "start": "10:00 AM",
-        "end": "10:00 PM"
-      }
-    ],
     "2026-12-21": [
       {
         "name": "Dave",
@@ -396,6 +142,218 @@
         "name": "Stuart",
         "start": "5:00 PM",
         "end": "1:30 AM"
+      },
+      {
+        "name": "Scott M.",
+        "start": "10:00 AM",
+        "end": "10:00 PM"
+      }
+    ],
+    "2026-12-28": [
+      {
+        "name": "Dave",
+        "start": "9:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Chloe",
+        "start": "5:00 PM",
+        "end": "1:30 AM"
+      },
+      {
+        "name": "Aaron",
+        "start": "11:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Jane",
+        "start": "5:00 PM",
+        "end": "1:30 AM"
+      },
+      {
+        "name": "Frank",
+        "start": "10:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Scott M.",
+        "start": "5:00 PM",
+        "end": "10:00 PM"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "name": "Dave",
+        "start": "9:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Chloe",
+        "start": "5:00 PM",
+        "end": "1:30 AM"
+      },
+      {
+        "name": "Aaron",
+        "start": "11:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Jane",
+        "start": "5:00 PM",
+        "end": "1:30 AM"
+      },
+      {
+        "name": "Frank",
+        "start": "10:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Scott M.",
+        "start": "5:00 PM",
+        "end": "10:00 PM"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "name": "Dave",
+        "start": "6:45 AM",
+        "end": "11:00 AM"
+      },
+      {
+        "name": "Keefe",
+        "start": "8:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Chaz",
+        "start": "5:00 PM",
+        "end": "1:30 AM"
+      },
+      {
+        "name": "Aaron",
+        "start": "2:00 PM",
+        "end": "8:00 PM"
+      },
+      {
+        "name": "Stuart",
+        "start": "5:00 PM",
+        "end": "1:30 AM"
+      },
+      {
+        "name": "Junior",
+        "start": "11:00 AM",
+        "end": "4:30 PM"
+      },
+      {
+        "name": "Frank",
+        "start": "10:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Scott M.",
+        "start": "5:00 PM",
+        "end": "10:00 PM"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "name": "Keefe",
+        "start": "5:00 PM",
+        "end": "3:00 AM"
+      },
+      {
+        "name": "Chloe",
+        "start": "12:00 PM",
+        "end": "6:00 PM"
+      },
+      {
+        "name": "Chaz",
+        "start": "5:00 PM",
+        "end": "3:00 AM"
+      },
+      {
+        "name": "Jane",
+        "start": "11:00 AM",
+        "end": "8:00 PM"
+      },
+      {
+        "name": "Stuart",
+        "start": "5:00 PM",
+        "end": "3:00 AM"
+      },
+      {
+        "name": "Junior",
+        "start": "11:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Laura",
+        "start": "5:00 PM",
+        "end": "10:00 PM"
+      },
+      {
+        "name": "Frank",
+        "start": "10:00 AM",
+        "end": "5:00 PM"
+      }
+    ],
+    "2027-01-02": [
+      {
+        "name": "Keefe",
+        "start": "9:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Chaz",
+        "start": "5:00 PM",
+        "end": "1:30 AM"
+      },
+      {
+        "name": "Aaron",
+        "start": "5:00 PM",
+        "end": "1:30 AM"
+      },
+      {
+        "name": "Stuart",
+        "start": "11:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Allanah",
+        "start": "11:00 AM",
+        "end": "6:00 PM"
+      },
+      {
+        "name": "Laura",
+        "start": "10:00 AM",
+        "end": "10:00 PM"
+      }
+    ],
+    "2027-01-03": [
+      {
+        "name": "Dave",
+        "start": "10:00 AM",
+        "end": "10:30 AM"
+      },
+      {
+        "name": "Chloe",
+        "start": "5:00 PM",
+        "end": "1:30 AM"
+      },
+      {
+        "name": "Aaron",
+        "start": "5:00 PM",
+        "end": "1:30 AM"
+      },
+      {
+        "name": "Stuart",
+        "start": "11:00 AM",
+        "end": "5:00 PM"
+      },
+      {
+        "name": "Junior",
+        "start": "10:30 AM",
+        "end": "5:00 PM"
       },
       {
         "name": "Scott M.",
