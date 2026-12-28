@@ -1,91 +1,6 @@
 {
-  "generated": "2026-12-21T08:00:30",
+  "generated": "2026-12-28T08:00:31",
   "events": [
-    {
-      "date": "2026-12-21",
-      "room": "Calendar",
-      "what": "Xmas Market"
-    },
-    {
-      "date": "2026-12-21",
-      "room": "Events",
-      "what": "xmas movies"
-    },
-    {
-      "date": "2026-12-22",
-      "room": "Calendar",
-      "what": "Xmas Market"
-    },
-    {
-      "date": "2026-12-22",
-      "room": "Events",
-      "what": "chaz quiz"
-    },
-    {
-      "date": "2026-12-22",
-      "room": "Main Duties",
-      "what": "bid food delivery"
-    },
-    {
-      "date": "2026-12-23",
-      "room": "Calendar",
-      "what": "Xmas Market"
-    },
-    {
-      "date": "2026-12-23",
-      "room": "Events",
-      "what": "karaoke"
-    },
-    {
-      "date": "2026-12-23",
-      "room": "Other",
-      "what": "Keefe Office"
-    },
-    {
-      "date": "2026-12-24",
-      "room": "Calendar",
-      "what": "XMAS EVE"
-    },
-    {
-      "date": "2026-12-24",
-      "room": "Events",
-      "what": "happy"
-    },
-    {
-      "date": "2026-12-25",
-      "room": "Calendar",
-      "what": "XMAS DAY"
-    },
-    {
-      "date": "2026-12-25",
-      "room": "Events",
-      "what": "holidays"
-    },
-    {
-      "date": "2026-12-25",
-      "room": "Main Duties",
-      "what": "drink delivery"
-    },
-    {
-      "date": "2026-12-26",
-      "room": "Calendar",
-      "what": "BOXING DAY"
-    },
-    {
-      "date": "2026-12-26",
-      "room": "Events",
-      "what": "folks"
-    },
-    {
-      "date": "2026-12-27",
-      "room": "Calendar",
-      "what": "Xmas Market"
-    },
-    {
-      "date": "2026-12-27",
-      "room": "Events",
-      "what": "open mic"
-    },
     {
       "date": "2026-12-28",
       "room": "Calendar",
@@ -163,6 +78,61 @@
     },
     {
       "date": "2027-01-03",
+      "room": "Events",
+      "what": "open mic"
+    },
+    {
+      "date": "2027-01-04",
+      "room": "Events",
+      "what": "tarot and movies"
+    },
+    {
+      "date": "2027-01-05",
+      "room": "Events",
+      "what": "quiz"
+    },
+    {
+      "date": "2027-01-05",
+      "room": "Main Duties",
+      "what": "bid food delivery"
+    },
+    {
+      "date": "2027-01-06",
+      "room": "Events",
+      "what": "karaoke"
+    },
+    {
+      "date": "2027-01-06",
+      "room": "Other",
+      "what": "Keefe Office"
+    },
+    {
+      "date": "2027-01-07",
+      "room": "Events",
+      "what": "live music"
+    },
+    {
+      "date": "2027-01-07",
+      "room": "Other",
+      "what": "Keefe lines"
+    },
+    {
+      "date": "2027-01-08",
+      "room": "Events",
+      "what": "live music"
+    },
+    {
+      "date": "2027-01-08",
+      "room": "Main Duties",
+      "what": "drink delivery"
+    },
+    {
+      "date": "2027-01-09",
+      "room": "Events",
+      "what": "live music"
+    },
+    {
+      "date": "2027-01-10",
       "room": "Events",
       "what": "open mic"
     }
